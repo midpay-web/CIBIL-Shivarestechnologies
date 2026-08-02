@@ -1,4 +1,14 @@
-<
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Check Cibil — Know Your Credit. Build Your Future.</title>
+    
+    <!-- Meta Tags & SEO -->
+    <meta name="description" content="Check your credit score, understand your credit profile, and get practical insights to help you make smarter financial decisions with Check Cibil." />
+    <meta name="keywords" content="credit rating agencies, cibil score improvement, credit repair, cibil score check, check cibil, shivaresqtechnologies" />
+    <meta name="robots" content="index, follow" />
     <meta name="author" content="Shivaresqtechnologies" />
     <meta name="geo.region" content="IN-DL" />
     <meta name="geo.placename" content="New Delhi" />
@@ -105,7 +115,199 @@
 
         #popup-container p {
             font-size: 0.95rem;
- 
+            color: var(--text-muted);
+            margin-bottom: 1rem;
+        }
+
+        #popup-container h5 {
+            font-size: 0.85rem;
+            margin-bottom: 1rem;
+        }
+
+        /* Sticky Navigation Header */
+        header.sticky-top {
+            background: rgba(255, 255, 255, 0.95) !important;
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid var(--border-color);
+            box-shadow: var(--shadow-sm);
+        }
+
+        .navbar {
+            padding: 0.85rem 0;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+        }
+
+        .brand-name-header {
+            font-weight: 800;
+            font-size: 1.5rem;
+            text-decoration: none;
+            letter-spacing: -0.01em;
+            display: inline-flex;
+            gap: 4px;
+        }
+
+        .brand-part-1 {
+            color: var(--primary-blue);
+        }
+
+        .brand-part-2 {
+            color: var(--primary-navy);
+        }
+
+        .navbar-nav .nav-link {
+            font-weight: 600;
+            color: var(--text-main) !important;
+            padding: 0.5rem 1rem !important;
+            transition: color 0.2s ease;
+            font-size: 1.05rem;
+        }
+
+        .navbar-nav .nav-link:hover, 
+        .navbar-nav .nav-link.active {
+            color: var(--primary-blue) !important;
+        }
+
+        .btn-secondary {
+            background-color: var(--primary-blue) !important;
+            border-color: var(--primary-blue) !important;
+            border-radius: 8px !important;
+            font-weight: 600 !important;
+            padding: 0.7rem 1.4rem !important;
+            font-size: 1.05rem !important;
+            transition: all 0.2s ease;
+        }
+
+        .btn-secondary:hover {
+            background-color: var(--primary-blue-hover) !important;
+            transform: translateY(-1px);
+            box-shadow: var(--shadow-md);
+        }
+
+        /* Hero Carousel & Banner */
+        .hero-carousel {
+            background: linear-gradient(135deg, #E0F2FE 0%, var(--white) 100%);
+            padding: 5rem 0;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .carousel-item h3 {
+            color: var(--text-muted);
+            font-weight: 600;
+            font-size: 1.4rem;
+        }
+
+        .carousel-item h2 {
+            color: var(--primary-navy);
+            font-weight: 800;
+            letter-spacing: -0.02em;
+            font-size: 2.3rem;
+        }
+
+        .carousel-item img {
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow-md);
+        }
+
+        /* Fallback Graphic Box */
+        .fallback-graphic {
+            background: linear-gradient(135deg, var(--primary-blue), var(--accent-teal));
+            border-radius: var(--radius-lg);
+            padding: 3rem 1.5rem;
+            color: var(--white);
+            text-align: center;
+            box-shadow: var(--shadow-md);
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .fallback-graphic i {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            color: var(--light-blue);
+        }
+
+        /* Conversion Form Section */
+        .formSection {
+            background: linear-gradient(135deg, var(--primary-navy) 0%, #1E293B 100%);
+            padding: 5rem 0;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .formSection .h3 {
+            font-weight: 700;
+            font-size: 1.4rem;
+        }
+
+        .formSection .discount {
+            text-decoration: line-through;
+            opacity: 0.6;
+            font-size: 1.1rem;
+        }
+
+        .formSection .form-control {
+            background: rgba(255, 255, 255, 0.08);
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            color: var(--white);
+            border-radius: 8px;
+            padding: 0.9rem 1rem;
+            font-size: 1rem;
+        }
+
+        .formSection .form-control::placeholder {
+            color: #94A3B8;
+        }
+
+        .formSection .form-control:focus {
+            background: rgba(255, 255, 255, 0.12);
+            border-color: var(--light-blue);
+            color: var(--white);
+            box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.2);
+        }
+
+        /* Feature Cards Grid */
+        .services-section-six, .benefits {
+            padding: 5rem 0;
+        }
+
+        .services-block-nine .inner-box {
+            background: var(--white);
+            padding: 2.5rem 1.5rem;
+            border-radius: var(--radius-lg);
+            border: 1px solid var(--border-color);
+            box-shadow: var(--shadow-sm);
+            height: 100%;
+            transition: all 0.3s ease;
+            position: relative;
+        }
+
+        .services-block-nine .inner-box:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-lg);
+            border-color: var(--light-blue);
+        }
+
+        .service-number {
+            width: 40px;
+            height: 40px;
+            background: #E0F2FE;
+            color: var(--primary-blue);
+            font-weight: 700;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1rem;
+            margin-bottom: 1.2rem;
+        }
+
         .services-block-nine .icon-box i {
             font-size: 1.5rem;
             color: var(--primary-blue);
