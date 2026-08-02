@@ -1,0 +1,1168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Check Cibil — Know Your Credit. Build Your Future.</title>
+    
+    <!-- Meta Tags & SEO -->
+    <meta name="description" content="Check your credit score, understand your credit profile, and get practical insights to help you make smarter financial decisions with Check Cibil." />
+    <meta name="keywords" content="credit rating agencies, cibil score improvement, credit repair, cibil score check, check cibil, shivaresqtechnologies" />
+    <meta name="robots" content="index, follow" />
+    <meta name="author" content="Shivaresqtechnologies" />
+    <meta name="geo.region" content="IN-DL" />
+    <meta name="geo.placename" content="New Delhi" />
+
+    <!-- Google Fonts: Poppins & Plus Jakarta Sans -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        :root {
+            --primary-navy: #0F172A;
+            --primary-blue: #0284C7;
+            --primary-blue-hover: #0369A1;
+            --light-blue: #38BDF8;
+            --accent-teal: #0D9488;
+            --success-green: #10B981;
+            --bg-light: #F0F9FF;
+            --text-main: #1E293B;
+            --text-muted: #64748B;
+            --border-color: #BAE6FD;
+            --white: #FFFFFF;
+            --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.05);
+            --shadow-md: 0 4px 12px rgba(2, 132, 199, 0.1);
+            --shadow-lg: 0 20px 25px -5px rgba(15, 23, 42, 0.12), 0 10px 10px -5px rgba(15, 23, 42, 0.04);
+            --radius-lg: 16px;
+            --radius-md: 10px;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Poppins', 'Plus Jakarta Sans', sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: var(--bg-light);
+            color: var(--text-main);
+            line-height: 1.6;
+            font-size: 1.05rem;
+            position: relative;
+        }
+
+        /* MIDPAY SAMPLE DESIGN Watermark Overlay covering entire screen without blocking text interaction */
+        .sample-watermark-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100vw;
+            height: 100vh;
+            pointer-events: none;
+            z-index: 9999;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+            align-content: space-around;
+            opacity: 0.06;
+            overflow: hidden;
+        }
+
+        .watermark-text {
+            font-size: 4rem;
+            font-weight: 900;
+            color: #0F172A;
+            transform: rotate(-30deg);
+            white-space: nowrap;
+            user-select: none;
+            padding: 3rem;
+        }
+
+        /* Disclaimer Top Popup */
+        #popup-container {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            max-width: 420px;
+            background: var(--white);
+            border: 1px solid var(--border-color);
+            padding: 1.75rem;
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow-lg);
+            z-index: 20000;
+            display: none;
+        }
+
+        #popup-container h2 {
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: var(--primary-navy);
+            margin-bottom: 0.75rem;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        #popup-container p {
+            font-size: 0.95rem;
+            color: var(--text-muted);
+            margin-bottom: 1rem;
+        }
+
+        #popup-container h5 {
+            font-size: 0.85rem;
+            margin-bottom: 1rem;
+        }
+
+        /* Sticky Navigation Header */
+        header.sticky-top {
+            background: rgba(255, 255, 255, 0.95) !important;
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid var(--border-color);
+            box-shadow: var(--shadow-sm);
+        }
+
+        .navbar {
+            padding: 0.85rem 0;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+        }
+
+        .brand-name-header {
+            font-weight: 800;
+            font-size: 1.75rem;
+            text-decoration: none;
+            letter-spacing: -0.01em;
+            display: inline-flex;
+            gap: 4px;
+        }
+
+        .brand-part-1 {
+            color: var(--primary-blue);
+        }
+
+        .brand-part-2 {
+            color: var(--primary-navy);
+        }
+
+        .navbar-nav .nav-link {
+            font-weight: 600;
+            color: var(--text-main) !important;
+            padding: 0.5rem 1rem !important;
+            transition: color 0.2s ease;
+            font-size: 1.05rem;
+        }
+
+        .navbar-nav .nav-link:hover, 
+        .navbar-nav .nav-link.active {
+            color: var(--primary-blue) !important;
+        }
+
+        .btn-secondary {
+            background-color: var(--primary-blue) !important;
+            border-color: var(--primary-blue) !important;
+            border-radius: 8px !important;
+            font-weight: 600 !important;
+            padding: 0.7rem 1.4rem !important;
+            font-size: 1.05rem !important;
+            transition: all 0.2s ease;
+        }
+
+        .btn-secondary:hover {
+            background-color: var(--primary-blue-hover) !important;
+            transform: translateY(-1px);
+            box-shadow: var(--shadow-md);
+        }
+
+        .lang-select {
+            padding: 8px 14px;
+            border-radius: 8px;
+            border: 1px solid var(--border-color);
+            background: var(--white);
+            color: var(--text-main);
+            font-size: 0.95rem;
+            font-weight: 600;
+            cursor: pointer;
+        }
+
+        /* Hero Carousel & Banner */
+        .hero-carousel {
+            background: linear-gradient(135deg, #E0F2FE 0%, var(--white) 100%);
+            padding: 5rem 0;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .carousel-item h3 {
+            color: var(--text-muted);
+            font-weight: 600;
+            font-size: 1.4rem;
+        }
+
+        .carousel-item h2 {
+            color: var(--primary-navy);
+            font-weight: 800;
+            letter-spacing: -0.02em;
+            font-size: 2.75rem;
+        }
+
+        .carousel-item img {
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow-md);
+        }
+
+        /* Fallback Graphic Box */
+        .fallback-graphic {
+            background: linear-gradient(135deg, var(--primary-blue), var(--accent-teal));
+            border-radius: var(--radius-lg);
+            padding: 3.5rem 2.5rem;
+            color: var(--white);
+            text-align: center;
+            box-shadow: var(--shadow-md);
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .fallback-graphic i {
+            font-size: 3.5rem;
+            margin-bottom: 1rem;
+            color: var(--light-blue);
+        }
+
+        /* Conversion Form Section */
+        .formSection {
+            background: linear-gradient(135deg, var(--primary-navy) 0%, #1E293B 100%);
+            padding: 6rem 0;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .formSection .h3 {
+            font-weight: 700;
+            font-size: 1.75rem;
+        }
+
+        .formSection .discount {
+            text-decoration: line-through;
+            opacity: 0.6;
+            font-size: 1.2rem;
+        }
+
+        .formSection .form-control {
+            background: rgba(255, 255, 255, 0.08);
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            color: var(--white);
+            border-radius: 8px;
+            padding: 1rem 1.2rem;
+            font-size: 1.05rem;
+        }
+
+        .formSection .form-control::placeholder {
+            color: #94A3B8;
+        }
+
+        .formSection .form-control:focus {
+            background: rgba(255, 255, 255, 0.12);
+            border-color: var(--light-blue);
+            color: var(--white);
+            box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.2);
+        }
+
+        /* Feature Cards Grid */
+        .services-section-six, .benefits {
+            padding: 6rem 0;
+        }
+
+        .services-block-nine .inner-box {
+            background: var(--white);
+            padding: 3rem 2rem;
+            border-radius: var(--radius-lg);
+            border: 1px solid var(--border-color);
+            box-shadow: var(--shadow-sm);
+            height: 100%;
+            transition: all 0.3s ease;
+            position: relative;
+        }
+
+        .services-block-nine .inner-box:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-lg);
+            border-color: var(--light-blue);
+        }
+
+        .service-number {
+            width: 42px;
+            height: 42px;
+            background: #E0F2FE;
+            color: var(--primary-blue);
+            font-weight: 700;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.05rem;
+            margin-bottom: 1.25rem;
+        }
+
+        .services-block-nine .icon-box i {
+            font-size: 1.75rem;
+            color: var(--primary-blue);
+            margin-bottom: 1rem;
+        }
+
+        .services-block-nine h6 {
+            color: var(--primary-navy);
+            font-size: 1.25rem;
+            margin-bottom: 0.75rem;
+            font-weight: 700;
+        }
+
+        .services-block-nine .text {
+            color: var(--text-muted);
+            font-size: 1rem;
+        }
+
+        /* Informational Cards */
+        .info-card-block {
+            background: var(--white);
+            border-radius: var(--radius-lg);
+            padding: 3.5rem;
+            border: 1px solid var(--border-color);
+            box-shadow: var(--shadow-sm);
+        }
+
+        .info-card-block h2 {
+            font-size: 2.25rem;
+            font-weight: 800;
+        }
+
+        .info-card-block p {
+            font-size: 1.1rem;
+        }
+
+        /* Services Custom Grid */
+        .first-screen__cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+            gap: 1.75rem;
+            margin-top: 2.5rem;
+        }
+
+        .first-screen__cards .card {
+            background: var(--white);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-lg);
+            padding: 2.25rem;
+            box-shadow: var(--shadow-sm);
+            transition: all 0.2s ease;
+        }
+
+        .first-screen__cards .card:hover {
+            box-shadow: var(--shadow-md);
+            border-color: var(--primary-blue);
+        }
+
+        .first-screen__cards .card h4 {
+            color: var(--primary-navy);
+            font-size: 1.3rem;
+            font-weight: 700;
+            margin-bottom: 0.85rem;
+        }
+
+        .first-screen__cards .card p {
+            color: var(--text-muted);
+            font-size: 1rem;
+            margin-bottom: 0;
+        }
+
+        /* Benefits Grid */
+        .benefits .d-flex {
+            background: var(--white);
+            padding: 2rem;
+            border-radius: var(--radius-lg);
+            border: 1px solid var(--border-color);
+            height: 100%;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .benefits h4 {
+            color: var(--primary-navy);
+            font-size: 1.25rem;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+        }
+
+        .benefits p {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+            margin-bottom: 0.85rem;
+        }
+
+        .learn-more {
+            color: var(--primary-blue);
+            font-weight: 600;
+            font-size: 0.95rem;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .learn-more:hover {
+            color: var(--primary-blue-hover);
+        }
+
+        /* Floating Action Buttons */
+        .buy-now-btn, .call-now-btn {
+            position: fixed;
+            z-index: 100;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding: 12px 20px;
+            border-radius: 35px;
+            box-shadow: var(--shadow-lg);
+            transition: transform 0.2s ease;
+            color: var(--white);
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 0.95rem;
+        }
+
+        .buy-now-btn {
+            bottom: 30px;
+            right: 30px;
+            background: #25D366;
+        }
+
+        .call-now-btn {
+            bottom: 100px;
+            right: 30px;
+            background: var(--primary-blue);
+        }
+
+        .buy-now-btn:hover, .call-now-btn:hover {
+            transform: scale(1.05);
+            color: var(--white);
+        }
+
+        .buy-now-btn img, .call-now-btn img {
+            width: 24px;
+            height: 24px;
+        }
+
+        /* Modal Customization */
+        .modal.right .modal-dialog {
+            position: fixed;
+            right: 0;
+            top: 0;
+            margin: 0;
+            width: 100%;
+            max-width: 440px;
+            height: 100vh;
+        }
+
+        .modal.right .modal-content {
+            height: 100vh;
+            border: none;
+            border-radius: 0;
+        }
+
+        .modal-body {
+            background: var(--primary-navy) !important;
+            padding: 2.5rem !important;
+        }
+
+        /* Footer */
+        footer.footer_area {
+            background: var(--primary-navy);
+            color: var(--white);
+            padding: 6rem 0 2.5rem 0;
+        }
+
+        .sf_title {
+            color: var(--white);
+            font-size: 1.2rem;
+            font-weight: 700;
+            margin-bottom: 1.5rem;
+            letter-spacing: 0.01em;
+        }
+
+        .single_ftr ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .single_ftr ul li {
+            margin-bottom: 0.8rem;
+        }
+
+        .single_ftr ul li a {
+            color: #94A3B8;
+            text-decoration: none;
+            font-size: 1rem;
+            transition: color 0.2s;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .single_ftr ul li a:hover {
+            color: var(--light-blue);
+        }
+
+        .social-wrapper-two a {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 42px;
+            height: 42px;
+            background: rgba(255, 255, 255, 0.08);
+            border-radius: 10px;
+            color: var(--white);
+            margin-right: 10px;
+            transition: background 0.2s;
+            text-decoration: none;
+            font-size: 1.1rem;
+        }
+
+        .social-wrapper-two a:hover {
+            background: var(--primary-blue);
+        }
+
+        .ftr_btm_area {
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            margin-top: 3.5rem;
+            padding-top: 2.5rem;
+            font-size: 0.95rem;
+            color: #94A3B8;
+        }
+
+        @media (max-width: 768px) {
+            .hero-carousel {
+                padding: 3rem 0;
+            }
+            .formSection {
+                padding: 4rem 0;
+            }
+            .brand-name-header {
+                font-size: 1.4rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- MIDPAY SAMPLE DESIGN Watermark Overlay -->
+    <div class="sample-watermark-overlay">
+        <div class="watermark-text">MIDPAY SAMPLE DESIGN</div>
+        
+    </div>
+
+    <!-- Sticky Navigation Header -->
+    <header class="sticky-top w-100">
+        <nav class="container">
+            <div class="d-flex justify-content-end align-items-center pt-2 pb-1">
+                <div class="d-flex align-items-center gap-3">
+                    <select id="langSelect" class="lang-select" onchange="changeLanguage(this.value)">
+                        <option value="en">English</option>
+                        <option value="hi">हिंदी (Hindi)</option>
+                        <option value="bn">বাংলা (Bengali)</option>
+                        <option value="te">తెలుగు (Telugu)</option>
+                        <option value="mr">मराठी (Marathi)</option>
+                        <option value="ta">தமிழ் (Tamil)</option>
+                        <option value="gu">ગુજરાતી (Gujarati)</option>
+                        <option value="kn">ಕನ್ನಡ (Kannada)</option>
+                        <option value="ml">മലയാളം (Malayalam)</option>
+                        <option value="pa">ਪੰਜਾਬੀ (Punjabi)</option>
+                    </select>
+                    <strong><a href="#" class="text-primary text-decoration-none d-flex align-items-center gap-1" style="font-size: 1rem;"><i class="fas fa-sign-in-alt"></i> Login</a></strong>
+                </div>
+            </div>
+        </nav>
+        <nav class="navbar navbar-expand-lg w-100">
+            <div class="container">
+                <div class="logo">
+                    <a href="#" class="text-decoration-none brand-name-header">
+                        <span class="brand-part-1">Shivaresq</span><span class="brand-part-2">technologies</span>
+                    </a>
+                </div>
+                <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="ms-auto navbar-nav mb-2 mb-lg-0 align-items-lg-center gap-lg-3">
+                        <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#">About Us</a></li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Services</a>
+                            <ul class="dropdown-menu shadow-sm border-0 rounded-3">
+                                <li><a class="dropdown-item py-2" href="#" style="font-size: 1rem;">CIBIL Score</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item"><a class="nav-link" href="#">Blog</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#">Contact Us</a></li>
+                    </ul>
+                    <div class="ms-lg-3 mt-3 mt-lg-0">
+                        <a href="#">
+                            <button class="btn btn-secondary px-4 w-100">Need Help?</button>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <h1 class="d-none">Take Some Easy Steps to Increase Your Credit Score</h1>
+
+    <!-- Disclaimer Popup -->
+    <div class="py-5" id="popup-container">
+        <h2><img src="assets/img/disclaimer.png" alt="Alert" width="30" onerror="this.style.display='none'" />Disclaimer &amp; Confirmation!</h2>
+        <p>This website is not an advertisement, invitation, or request for services from the Firm. Accessing it does not establish an attorney-client relationship.</p>
+        <h5>From <span class="text-primary fw-bold">Shivaresqtechnologies / Check Cibil</span></h5>
+        <div id="close-button" onclick="closePopup()">
+            <button class="btn btn-secondary btn-sm w-100">Close</button>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            document.getElementById("popup-container").style.display = "block";
+        });
+        function closePopup() {
+            document.getElementById("popup-container").style.display = "none";
+        }
+    </script>
+
+    <!-- Hero Section Carousel -->
+    <section class="hero-carousel">
+        <div class="container">
+            <div id="carouselExampleAutoplaying" class="carousel slide" data-bs-ride="carousel" data-bs-interval="3500">
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <div class="row align-items-center p-3">
+                            <div class="col-md-7 mb-4 mb-md-0">
+                                <h3 class="fw-bold mb-2">Access your detailed</h3>
+                                <h2 class="display-5 fw-bold text-primary mb-3">
+                                    <span data-i18n="hero_h1">Credit Report with</span> <br><span class="text-dark">Check Cibil</span>
+                                </h2>
+                                <p class="text-muted mb-4 fs-5"><span class="fw-bold text-dark">Gain insights for smarter financial decisions.</span></p>
+                                <a data-bs-toggle="modal" data-bs-target="#myModal">
+                                    <button class="btn btn-secondary px-4 py-3">
+                                        Get Report &nbsp;&nbsp;&nbsp;
+                                        <i class="fas fa-arrow-right"></i>
+                                    </button>
+                                </a>
+                            </div>
+                            <div class="col-md-5">
+                                <img src="https://cdn.corenexis.com/f/728BTK0Wim8.jpeg" class="img-fluid shadow-sm rounded-4" alt="Credit Report" />
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="row align-items-center p-3">
+                            <div class="col-md-7 mb-4 mb-md-0">
+                                <h3 class="fw-bold text-primary mb-2">Don't worry, let our</h3>
+                                <h2 class="display-5 fw-bold mb-3"><span class="text-primary">Credit Experts</span> guide you</h2>
+                                <p class="text-muted mb-4 fs-5">
+                                    Through a detailed analysis report and gain valuable insights.
+                                </p>
+                                <a data-bs-toggle="modal" data-bs-target="#myModal">
+                                    <button class="btn btn-secondary px-4 py-3">
+                                        CHECK RATES &nbsp;&nbsp;&nbsp;<i class="fas fa-arrow-right"></i>
+                                    </button>
+                                </a>
+                            </div>
+                            <div class="col-md-5">
+                                <img src="https://cdn.corenexis.com/f/728BTK0Wim8.jpeg" class="img-fluid shadow-sm rounded-4" alt="Experts" />
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="row align-items-center p-3">
+                            <div class="col-md-7 mb-4 mb-md-0">
+                                <h2 class="display-5 fw-bold text-primary mb-3">Boost Your <span class="text-dark">Credit Score</span></h2>
+                                <h3 class="fw-bold mb-4">with Our Experts at <span class="text-primary">Shivaresqtechnologies</span></h3>
+                                <a data-bs-toggle="modal" data-bs-target="#myModal">
+                                    <button class="btn btn-secondary px-4 py-3">
+                                        CHECK RATES &nbsp;&nbsp;&nbsp;<i class="fas fa-arrow-right"></i>
+                                    </button>
+                                </a>
+                            </div>
+                            <div class="col-md-5">
+                                <img src="https://cdn.corenexis.com/f/728BTK0Wim8.jpeg" class="img-fluid shadow-sm rounded-4" alt="Boost Score" />
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Form Conversion Section -->
+    <section class="py-5 formSection">
+        <div class="container">
+            <div class="row justify-content-center text-center mb-4">
+                <div class="col-12">
+                    <p class="h3 text-white">Get Instant Detailed CIBIL Report at just <span class="fw-bold text-success">₹299</span>&nbsp;<span class="discount">(999)</span></p>
+                </div>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-lg-10">
+                    <form class="row g-3 justify-content-center align-items-center" autocomplete="off" method="POST" action="#">
+                        <div class="col-md-4 col-12">
+                            <input class="form-control" type="text" placeholder="Your Name" name="name" maxlength="21" minlength="3" required />
+                        </div>
+                        <div class="col-md-4 col-12">
+                            <input class="form-control" type="email" name="email" placeholder="Your Email address" required />
+                        </div>
+                        <div class="col-md-4 col-12">
+                            <input class="form-control" type="text" name="mobile" minlength="10" maxlength="13" placeholder="Mobile Number" required />
+                        </div>
+                        <div class="col-md-3 text-center mt-4">
+                            <button type="submit" name="submit" class="btn btn-secondary w-100 py-3">Submit Request</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Credit Repair Information -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row align-items-center g-5">
+                <div class="col-md-5">
+                    <img src="https://cdn.corenexis.com/f/728BTK0Wim8.jpeg" class="img-fluid shadow-sm rounded-4" alt="Credit Repair" />
+                </div>
+                <div class="col-md-7">
+                    <div class="info-card-block">
+                        <h2 class="h2 fw-bold text-primary mb-3">What is Credit Repair?</h2>
+                        <p class="text-muted mb-4">Credit Repair is the systematic process of addressing past-due payments and collections to enhance your credit score. The journey of repairing credit involves proactive steps, often benefiting from expert guidance.</p>
+                        <a data-bs-toggle="modal" data-bs-target="#myModal"><button class="btn btn-secondary px-4 py-3">Contact Us</button></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Credit Building Section -->
+    <section class="py-5 bg-white border-top border-bottom">
+        <div class="container">
+            <div class="row align-items-center g-5">
+                <div class="col-md-6">
+                    <h2 class="h2 fw-bold text-dark mb-3">What is Credit Building?</h2>
+                    <p class="text-muted mb-4">Credit Building involves actively cultivating a positive credit history by practicing responsible financial habits. This proactive approach enhances creditworthiness gradually, opening doors to better financial opportunities.</p>
+                    <a data-bs-toggle="modal" data-bs-target="#myModal"><button class="btn btn-secondary px-4 py-3">Contact Us</button></a>
+                </div>
+                <div class="col-md-6">
+                    <img src="https://cdn.corenexis.com/f/728BTK0Wim8.jpeg" class="img-fluid shadow-sm rounded-4" alt="Credit Building" />
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Grid -->
+    <section class="py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="text-primary fw-bold display-5">Our Services</h2>
+            </div>
+            <div class="first-screen__cards">
+                <div class="card">
+                    <h4>Suit Filed</h4>
+                    <p>Need to know how to remove suits filed in CIBIL? Learn straight from Shivaresqtechnologies experts.</p>
+                </div>
+                <div class="card">
+                    <h4>Written off</h4>
+                    <p>"Written Off" Status in your CIBIL report? Our professionals will investigate and deliver a detailed resolution plan.</p>
+                </div>
+                <div class="card">
+                    <h4>Overdue</h4>
+                    <p>Mitigate the impact of late payments, missed EMI payments, or delayed card payments on your credit profile.</p>
+                </div>
+                <div class="card">
+                    <h4>Credit Report Detail Analysis</h4>
+                    <p>Control your credit destiny with comprehensive credit report analysis and consistent actionable updates.</p>
+                </div>
+                <div class="card">
+                    <h4>Account Mismatch</h4>
+                    <p>Incorrect information in your credit report harms your credibility. Let us help you correct it promptly.</p>
+                </div>
+                <div class="card">
+                    <h4>Credit Score Reconstruction</h4>
+                    <p>Rebuild credit responsibly by paying bills on time, managing credit wisely, and maintaining healthy ratios.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Financial Progress Benefit Section -->
+    <section class="py-5 bg-white">
+        <div class="container">
+            <div class="row align-items-center g-5">
+                <div class="col-md-4 text-center">
+                    <img src="https://cdn.corenexis.com/f/728BTK0Wim8.jpeg" class="img-fluid shadow-sm rounded-4" alt="Financial Progress" />
+                </div>
+                <div class="col-md-8">
+                    <h2 class="text-primary fw-bold mb-4" style="font-size: 2rem;">We'll break down why having a solid credit history helps you make financial progress.</h2>
+                    <p class="text-muted mb-3">A solid credit history is a linchpin for financial progress. It unlocks opportunities for lower interest rates on loans and credit cards, giving you a financial edge. This positive credit standing not only enhances your borrowing capacity but also secures more favorable loan terms.</p>
+                    <p class="text-muted mb-3">Beyond loans, a good credit history can positively impact insurance premiums and employment opportunities. Maintaining a strong credit record provides a solid foundation for confident financial decision-making.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Second Form Section -->
+    <section class="py-5 formSection">
+        <div class="container">
+            <div class="row justify-content-center text-center mb-4">
+                <div class="col-12">
+                    <p class="h3 text-white">Get Instant Detailed CIBIL Report at just <span class="fw-bold text-success">₹299</span>&nbsp;<span class="discount">(999)</span></p>
+                </div>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-lg-10">
+                    <form class="row g-3 justify-content-center align-items-center" autocomplete="off" method="POST" action="#">
+                        <div class="col-md-4 col-12">
+                            <input class="form-control" type="text" placeholder="Your Name" name="name" maxlength="21" minlength="3" required />
+                        </div>
+                        <div class="col-md-4 col-12">
+                            <input class="form-control" type="email" name="email" placeholder="Your Email address" required />
+                        </div>
+                        <div class="col-md-4 col-12">
+                            <input class="form-control" type="text" name="mobile" minlength="10" maxlength="13" placeholder="Mobile Number" required />
+                        </div>
+                        <div class="col-md-3 text-center mt-4">
+                            <button type="submit" name="submit" class="btn btn-secondary w-100 py-3">Submit</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Company Section -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row align-items-center g-5">
+                <div class="col-md-8">
+                    <h2 class="h1 text-primary fw-bold pb-3">What is Shivaresqtechnologies</h2>
+                    <p class="text-muted">Shivaresqtechnologies is a leading credit consultancy company dedicated to enhancing your credit score and providing detailed credit reports.</p>
+                    <p class="text-muted mb-3">As pioneers in the field of credit repair in India, we operate nationwide, offering high-quality services. Beyond being a provider of credit solutions, we act as your trusted advisor, counselor, and expert.</p>
+                    <a href="#"><button class="btn btn-primary px-4 py-3">Know More</button></a>
+                </div>
+                <div class="col-md-4 text-center">
+                    <img src="https://cdn.corenexis.com/f/728BTK0Wim8.jpeg" class="img-fluid shadow-sm rounded-4" alt="Shivaresqtechnologies" />
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4 Simple Steps Section -->
+    <section class="services-section-six bg-white">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="display-5 fw-bold">Take Some Easy Steps <br><span class="text-primary">To Increase Your Credit Score</span></h2>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-3 col-md-6 col-sm-12">
+                    <div class="services-block-nine">
+                        <div class="inner-box">
+                            <div class="service-number">1</div>
+                            <div class="icon-box"><i class="fas fa-mobile-alt"></i></div>
+                            <h6 class="fw-bold">Expert Consultation</h6>
+                            <div class="text">Reach out to us if you're looking to improve your score. Our experts are ready to assist you.</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 col-sm-12">
+                    <div class="services-block-nine">
+                        <div class="inner-box">
+                            <div class="service-number">2</div>
+                            <div class="icon-box"><i class="fas fa-shield-alt"></i></div>
+                            <h6 class="fw-bold">Secure Your Analysis</h6>
+                            <div class="text">Unlock a detailed analysis of your credit report and get expert guidance.</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 col-sm-12">
+                    <div class="services-block-nine">
+                        <div class="inner-box">
+                            <div class="service-number">3</div>
+                            <div class="icon-box"><i class="fas fa-rocket"></i></div>
+                            <h6 class="fw-bold">Resolve & Boost</h6>
+                            <div class="text">Let our experts address negative flags and correct inaccuracies effectively.</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 col-sm-12">
+                    <div class="services-block-nine">
+                        <div class="inner-box">
+                            <div class="service-number">4</div>
+                            <div class="icon-box"><i class="fas fa-trophy"></i></div>
+                            <h6 class="fw-bold">Achieve Success</h6>
+                            <div class="text">Celebrate your financial success with confidence and maintain a strong credit profile.</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section class="py-5 benefits">
+        <div class="container">
+            <h2 class="text-primary fw-bold text-center mb-5 display-5">Benefits of Having a Good Credit Score</h2>
+            <div class="row g-4">
+                <div class="col-md-6">
+                    <div class="d-flex align-items-start gap-3">
+                        <div class="p-3 bg-light rounded text-primary fs-3"><i class="fas fa-hand-holding-usd"></i></div>
+                        <div>
+                            <h4>Financial Opportunities</h4>
+                            <p>Unlock a world of financial possibilities. Lenders see you as a trustworthy borrower for various credit options.</p>
+                            <a data-bs-toggle="modal" data-bs-target="#myModal" class="learn-more">Connect for Credit Info &nbsp;<i class="fa fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="d-flex align-items-start gap-3">
+                        <div class="p-3 bg-light rounded text-primary fs-3"><i class="fas fa-bolt"></i></div>
+                        <div>
+                            <h4>Faster Loan Approvals</h4>
+                            <p>A strong credit score expedites loan approvals, letting you seize opportunities without delay.</p>
+                            <a data-bs-toggle="modal" data-bs-target="#myModal" class="learn-more">Inquire Now &nbsp;<i class="fa fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="d-flex align-items-start gap-3">
+                        <div class="p-3 bg-light rounded text-primary fs-3"><i class="fas fa-star"></i></div>
+                        <div>
+                            <h4>Access to Premium Services</h4>
+                            <p>Enjoy exclusive access to premium financial services and products tailored for positive histories.</p>
+                            <a data-bs-toggle="modal" data-bs-target="#myModal" class="learn-more">Helpline Support &nbsp;<i class="fa fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="d-flex align-items-start gap-3">
+                        <div class="p-3 bg-light rounded text-primary fs-3"><i class="fas fa-percent"></i></div>
+                        <div>
+                            <h4>Lower Interest Rates</h4>
+                            <p>Empower yourself to secure loans at lower interest rates, saving money over the loan lifetime.</p>
+                            <a data-bs-toggle="modal" data-bs-target="#myModal" class="learn-more">Ask Us Anything &nbsp;<i class="fa fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Third Form Section -->
+    <section class="py-5 formSection">
+        <div class="container">
+            <div class="row justify-content-center text-center mb-4">
+                <div class="col-12">
+                    <p class="h3 text-white">Get Instant Detailed CIBIL Report at just <span class="fw-bold text-success">₹299</span>&nbsp;<span class="discount">(999)</span></p>
+                </div>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-lg-10">
+                    <form class="row g-3 justify-content-center align-items-center" autocomplete="off" method="POST" action="#">
+                        <div class="col-md-4 col-12">
+                            <input class="form-control" type="text" placeholder="Your Name" name="name" maxlength="21" minlength="3" required />
+                        </div>
+                        <div class="col-md-4 col-12">
+                            <input class="form-control" type="email" name="email" placeholder="Your Email address" required />
+                        </div>
+                        <div class="col-md-4 col-12">
+                            <input class="form-control" type="text" name="mobile" minlength="10" maxlength="13" placeholder="Mobile Number" required />
+                        </div>
+                        <div class="col-md-3 text-center mt-4">
+                            <button type="submit" name="submit" class="btn btn-secondary w-100 py-3">Submit</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Floating Action Buttons with Phone and WhatsApp Numbers Displayed -->
+    <a href="tel:+916309042509" id="callBtn" class="call-now-btn" aria-label="Call Now">
+        <i class="fas fa-phone-alt text-white fs-5"></i>
+        <span>+91-6309042509</span>
+    </a>
+    <a href="https://api.whatsapp.com/send?phone=+916309042509&text=Hi%20I%20have%20query%20about%20" class="buy-now-btn" aria-label="WhatsApp Chat">
+        <i class="fab fa-whatsapp text-white fs-4"></i>
+        <span>+91-6309042509</span>
+    </a>
+
+    <!-- Modal Popup Form -->
+    <div class="modal right fade" id="myModal" tabindex="-1" role="dialog" aria-modal="true">
+        <div class="modal-dialog">
+            <div class="modal-content shadow-lg">
+                <div class="modal-header border-0 bg-white px-4 pt-4">
+                    <h4 class="modal-title text-dark fw-bold fs-4">Fill the Below Details</h4>
+                    <button type="button" class="btn-close shadow-none" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <form autocomplete="off" method="POST" action="#">
+                        <div class="form-group mb-3">
+                            <label for="name" class="text-white small fw-bold mb-1" style="font-size: 1rem !important;">Name<span class="text-danger">*</span></label>
+                            <input type="text" class="form-control" placeholder="Your Name" name="name" id="name" minlength="3" maxlength="21" onkeyup="this.value = this.value.replace(/[^a-zA-Z\s]/g, '')" required>
+                        </div>
+                        <div class="form-group mb-3">
+                            <label for="email" class="text-white small fw-bold mb-1" style="font-size: 1rem !important;">Email<span class="text-danger">*</span></label>
+                            <input type="email" class="form-control" name="email" id="email" placeholder="yourmail@gmail.com" required>
+                        </div>
+                        <div class="form-group mb-3">
+                            <label for="phone" class="text-white small fw-bold mb-1" style="font-size: 1rem !important;">Phone<span class="text-danger">*</span></label>
+                            <input type="text" class="form-control" name="mobile" minlength="10" maxlength="13" id="phone" placeholder="Mobile Number" required>
+                        </div>
+                        <div class="form-group d-flex align-items-center mb-3">
+                            <input class="form-check-input rounded-circle me-2" type="checkbox" id="terms" name="terms" required style="width: 20px; height: 20px;">
+                            <label for="terms" class="form-check-label text-white" style="font-size: 0.95rem;">You can contact me based on the information provided above.<span class="text-danger">*</span></label>
+                        </div>
+                        <div class="form-group mb-2 mt-4">
+                            <button type="submit" class="btn btn-secondary w-100 py-3 fw-bold" name="submit">Submit Request</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer_area">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-6 mb-4 mb-md-0">
+                    <h2 class="text-white h3 fw-bold" style="font-size: 1.75rem;">Shivaresqtechnologies</h2>
+                    <h5 class="text-muted" style="font-size: 1.15rem;">Know Your Credit. Build Your Future.</h5>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <div class="social-wrapper-two menu mt-0">
+                        <a target="_blank" aria-label="Facebook" href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a target="_blank" aria-label="Instagram" href="#"><i class="fab fa-instagram"></i></a>
+                        <a target="_blank" aria-label="Youtube" href="#"><i class="fab fa-youtube"></i></a>
+                        <a target="_blank" aria-label="Twitter" href="#"><i class="fab fa-x-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="row pt-5 g-4">
+                <div class="col-md-3 col-6">
+                    <div class="single_ftr">
+                        <h4 class="sf_title">Services</h4>
+                        <ul>
+                            <li><a href="#"><i class="fa fa-caret-right"></i> Know about CIBIL score</a></li>
+                            <li><a href="#"><i class="fa fa-caret-right"></i> Check your CIBIL score</a></li>
+                            <li><a href="#"><i class="fa fa-caret-right"></i> CIBIL score repair agency</a></li>
+                            <li><a href="#"><i class="fa fa-caret-right"></i> Improve CIBIL score agency</a></li>
+                            <li><a href="#"><i class="fa fa-caret-right"></i> CIBIL score repair near me</a></li>
+                            <li><a href="#"><i class="fa fa-caret-right"></i> CIBIL score increase agency</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-md-3 col-6">
+                    <div class="single_ftr">
+                        <h4 class="sf_title">Credit Solutions</h4>
+                        <ul>
+                            <li><a href="#"><i class="fa fa-caret-right"></i> Clear credit score</a></li>
+                            <li><a href="#"><i class="fa fa-caret-right"></i> Credit report repair</a></li>
+                            <li><a href="#"><i class="fa fa-caret-right"></i> Fix credit report</a></li>
+                            <li><a href="#"><i class="fa fa-caret-right"></i> Fix my credit score</a></li>
+                            <li><a href="#"><i class="fa fa-caret-right"></i> Credit repair</a></li>
+                            <li><a href="#"><i class="fa fa-caret-right"></i> Credit improvement agency</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-md-3 col-6">
+                    <div class="single_ftr">
+                        <h4 class="sf_title">Other Services</h4>
+                        <ul>
+                            <li><a href="#"><i class="fa fa-caret-right"></i> Personal loan credit score</a></li>
+                            <li><a href="#"><i class="fa fa-caret-right"></i> Credit Score Repair</a></li>
+                            <li><a href="#"><i class="fa fa-caret-right"></i> Credit Score Builder</a></li>
+                            <li><a href="#"><i class="fa fa-caret-right"></i> Improve CIBIL Score</a></li>
+                            <li><a href="#"><i class="fa fa-caret-right"></i> Online CIBIL Repair</a></li>
+                            <li><a href="#"><i class="fa fa-caret-right"></i> CIBIL Score Improvement</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-md-3 col-6">
+                    <div class="single_ftr">
+                        <h4 class="sf_title">Quick Links</h4>
+                        <ul>
+                            <li><a href="#">Home</a></li>
+                            <li><a href="#">About us</a></li>
+                            <li><a href="#">CIBIL Score</a></li>
+                            <li><a href="#">Blog</a></li>
+                            <li><a href="#">Contact</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="ftr_btm_area text-center">
+                <p class="copyright_text mb-0" style="font-size: 1rem;">© 2026 Shivaresqtechnologies. All Rights Reserved. | <a href="#" class="text-white text-decoration-underline">Terms &amp; Conditions</a> | <a href="#" class="text-white text-decoration-underline">Privacy Policy</a> | <a href="#" class="text-white text-decoration-underline">Refund Policy</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS Script -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+        const translations = {
+            en: {
+                hero_h1: "Credit Report with"
+            },
+            hi: {
+                hero_h1: "क्रेडिट रिपोर्ट प्राप्त करें"
+            },
+            bn: {
+                hero_h1: "ক্রেডিট রিপোর্ট অ্যাক্সেস করুন"
+            },
+            te: {
+                hero_h1: "క్రెడిట్ నివేదికను యాక్సెస్ చేయండి"
+            },
+            mr: {
+                hero_h1: "क्रेडिट अहवाल मिळवा"
+            },
+            ta: {
+                hero_h1: "கிரெடிட் அறிக்கையைப் பெறுங்கள்"
+            },
+            gu: {
+                hero_h1: "ક્રેડિટ રિપોર્ટ મેળવો"
+            },
+            kn: {
+                hero_h1: "ಕ್ರೆಡಿಟ್ ವರದಿಯನ್ನು ಪಡೆಯಿರಿ"
+            },
+            ml: {
+                hero_h1: "ക്രെഡിറ്റ് റിപ്പോർട്ട് നേടൂ"
+            },
+            pa: {
+                hero_h1: "ਕ੍ਰੈਡਿਟ ਰਿਪੋਰਟ ਪ੍ਰਾਪਤ ਕਰੋ"
+            }
+        };
+
+        function changeLanguage(lang) {
+            const elements = document.querySelectorAll('[data-i18n]');
+            elements.forEach(el => {
+                const key = el.getAttribute('data-i18n');
+                if (translations[lang] && translations[lang][key]) {
+                    el.textContent = translations[lang][key];
+                }
+            });
+        }
+    </script>
+</body>
+</html>
